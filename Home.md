@@ -42,14 +42,14 @@ You can install the Designer plugin using the Moodle plugin installer. Here are 
 3. Go to "*`Site administration > Plugins > Install plugins`*".
 4. Upload the downloaded plugin ZIP file.
 5. Follow the prompts to install the plugin.
-6. Once the Designer plugin is installed, you can configure it by going to "*`Site Administration > Plugins > Course formats > Designer`*".
-From there, you can configure the course behaviour options, course header content, hero activity, and set the prerequisties courses.
+6. Once the Designer plugin is installed, you can configure it by going to "*` Site Administration > Plugins > Course formats > Designer`*".
+From there, you can configure the course behavior options, course header content, and hero activity, and set the prerequisites courses.
 
 Alternatively, you can also install the Designer plugin manually. Here are the steps to follow:
 
 1. Download the [**Designer**](https://moodle.org/plugins/format_designer) plugin from the Moodle plugins repository
 2. Unzip the downloaded file.
-3. Upload the designer folder to the "*`moodle/course/format`*" directory on your Moodle server.
+3. Upload the designer folder to the "*` moodle/course/format`*" directory on your Moodle server.
 4. Log in to your Moodle site as an administrator.
 5. Go to "*`Site administration > Notifications`*".
 6. Follow the prompts to install the plugin.
@@ -62,7 +62,7 @@ Alternatively, you can also install the Designer Pro plugin manually. Here are t
 
 1. Download the [**Designer Pro**](https://bdecent.de/product/designer-pro/) plugin from the Moodle plugins repository
 2. Unzip the downloaded file.
-3. Upload the designer folder to the "*`moodle/local`*" directory on your Moodle server.
+3. Upload the designer folder to the "*` moodle/local`*" directory on your Moodle server.
 4. Log in to your Moodle site as an administrator.
 5. Go to "*`Site administration > Notifications`*".
 6. Follow the prompts to install the plugin.
@@ -72,7 +72,7 @@ Alternatively, you can also install the Designer Pro plugin manually. Here are t
 
 ## Designer plugin Global Configurations:
 
-The Format Designer plugin for Moodle includes a Global Configuration section where you can customize various settings to applied by default for new courses.
+The Format Designer plugin for Moodle includes a Global Configuration section where you can customize various settings to be applied by default for new courses.
 To access the Designer global configuration Go to "*`Site administration > Plugins > Course formats > Designer`*"
 
 ### General:
@@ -85,7 +85,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 2. **Flow animation duration**: To change the animation duration of the flow animation for the sections, you can modify the relevant animation settings within the Format Designer.
 
 
-#### Hero activitiy:
+#### Hero activity:
 
 1. **Section-0 activities**:
 
@@ -93,7 +93,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     1. ***Disabled***: This option disables the section, making it inaccessible to students.
     2. ***Make hero activity and hide section 0***: This option designates the section title link as a hero activity on the "Secondary navigation" tab and hides the Section-0 label from the view, making it easily accessible for students.
-    3. ***Make hero activity and keep section 0 visible***: This option designates the section title link as a hero activity  while still keeping the Section-0 label visible on the "Secondary navigation" tab on the course view page for students.
+    3. ***Make hero activity and keep section 0 visible***: This option designates the section title link as a hero activity while still keeping the Section-0 label visible on the "Secondary navigation" tab on the course view page for students.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Section-0 activities" option in the course edit page.
@@ -105,7 +105,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     1. ***Disabled***: This option disables the hero activity for the section-0, meaning the section title link will not be displayed as a tab in the secondary navigation.
     2. ***Everywhere***: This option enables the hero activity to be displayed as a tab in the "secondary navigation" for all pages within the course and activity or other pages.
-    3. ***Only on course main page***: This option limits the display of the hero activity tab to the main page of the course. It will not be shown in the "secondary navigation" on the activity or other pages.
+    3. ***Only on the course main page***: This option limits the display of the hero activity tab to the main page of the course. It will not be shown in the "secondary navigation" on the activity or other pages.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Show as tab" option in the course edit page.
@@ -126,15 +126,14 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     ***Enabled***: This option allows you to include both the default "activity type" and the activity link on the nav tab in the "Secondary navigation" tab when using the "Hero activity" feature.
     
     <br><br>
-    <img src="./img/global/general-setting.png" alt="">
-![](https://bytebucket.org/lmsace/designer/raw/bc61529ce8349e0a0c45cceca8f27816f28598e6/img/global/general-setting.png?token=3b93f18a538dc201aef45e5668a20610086957da)
+![General setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/global/general-setting.png)
     <br><br>
 
 
 ### Course - Designer Pro Plugin Global Configuration
 
-1. **Course type**:
-    The "course type" option determines the style of the section activities are displayed on the course view page. It defines how the activities within each section are visually presented to the learners.
+1. **Course Type**:
+    The "course type" option determines the style of the section activities displayed on the course view page. It defines how the activities within each section are visually presented to the learners.
 
     The "Course type" option offers four different styles for displaying section activities on the course view page:
 
@@ -160,7 +159,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 3. **Accordion**:
     Accordion is a user interface pattern commonly used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area.
 
-    1. ***Enable***: "Accordion" used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area. By default, only one section is expanded at a time, and clicking on a section's title will collapse or expand its content.
+    1. ***Enable***: "Accordion" is used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area. By default, only one section is expanded at a time, and clicking on a section's title will collapse or expand its content.
 
     2. ***Disable***: When the accordion is disabled, it means that all the sections will be expanded by default, displaying their content simultaneously without the ability to collapse or expand them individually. This layout is useful when you want to present all the section content to the users without the need for collapsing or expanding functionality.
 
@@ -193,11 +192,11 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Course index visibility" option in the course edit page.
     <br><br>
 
-7. **Add course to secondary menu item on all course pages**:
+7. **Add a course to a secondary menu item on all course pages**:
     If this option is enabled, a course link will be added to all pages within the course, appearing in the secondary navigation menu.
 
     ***- Advanced option***:
-    The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Add course to secondary menu item on all course pages" option in the course edit page.
+    The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Add course to a secondary menu item on all course pages" option in the course edit page.
     <br><br>
 
 
@@ -232,7 +231,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 5. **Choose the staff role**:
-    Please select the staff role from the available options. The staff role is typically assigned to "Teacher, Manager, Non-editing teacher or Student" who have additional privileges and responsibilities within the system.
+    Please select the staff role from the available options. The staff role is typically assigned to a "Teacher, Manager, Non-editing teacher or Student" who has additional privileges and responsibilities within the system.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Choose the staff role" option in the course edit page.
@@ -245,8 +244,8 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     The "Prerequisites display" option provides three choices for displaying prerequisite courses:
 
     1. ***Disabled***: This option disables the display of prerequisite courses. Prerequisites will not be shown to users.
-    2. ***Above course content***: With this option selected, prerequisite courses will be displayed as card above the main course content. Users will see the prerequisite courses listed before they can access the current course.
-    3. ***On separate tab***: This option displays the prerequisite courses link in the "Secondary navigation" tab. Users can navigate to the prerequisite tab to view the required courses before accessing the current course.
+    2. ***Above course content***: With this option selected, prerequisite courses will be displayed as cards above the main course content. Users will see the prerequisite courses listed before they can access the current course.
+    3. ***On separate tab***: This option displays the prerequisite courses link in the "Secondary Navigation" tab. Users can navigate to the prerequisite tab to view the required courses before accessing the current course.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Display course prerequisites" option in the course edit page.
@@ -260,17 +259,17 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 3. **Automatically enrol students**:
-    The "Automatically enrol students" option enables automatic enrollment of students in prerequisite courses. 
+    The "Automatically enroll students" option enables automatic enrollment of students in prerequisite courses. 
 
     ***- Advanced option***:
-    The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Automatically enrol students" option in the course edit page.
+    The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Automatically enroll students" option in the course edit page.
     <br><br>
 
 4. **Unenrol students from prerequisites**:
-    The "Unenrol students from prerequisites" option is used to automatically unenroll students from prerequisite courses. When a course is set as a prerequisite to another course, this option allows for the automatic unenrollment of students who are enrolled in the prerequisite course.
+    The "Unenroll students from prerequisites" option is used to automatically unenroll students from prerequisite courses. When a course is set as a prerequisite to another course, this option allows for the automatic unenrollment of students who are enrolled in the prerequisite course.
 
     ***- Advanced option***:
-    The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Unenrol students from prerequisites" option in the course edit page.
+    The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Unenroll students from prerequisites" option in the course edit page.
     <br><br>
 
 5. **Group students in prerequisites**:
@@ -298,7 +297,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     The "Role for automatically enrolled students" option allows you to specify the role that will be assigned to students who are automatically enrolled in the prerequisite course.
 
     <br><br>
-    <img src="./img/global/course-setting.png" alt="">
+    ![Global course setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/global/course-setting.png)
     <br><br>
 
 
@@ -380,7 +379,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 9. **Layout columns - Desktop**:
-    The "Activity Layout columns - Desktop in section" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a desktop or larger screen. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
+    The "Activity Layout columns - Desktop in the section" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a desktop or larger screen. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
 
     You typically have the following options:
 
@@ -388,7 +387,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     2. ***Two Columns***: Activities within the section are displayed in two columns, with multiple activities per row. This layout allows for a more compact presentation of activities within the section, utilizing the available space more efficiently.
 
-    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity display within the section, accommodating more activities within the available space.
+    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity displayed within the section, accommodating more activities within the available space.
 
     4. ***Four Columns***: Activities are displayed in four columns, with multiple activities per row. This layout allows for multiple activities to be shown in each row, increasing the density of the activity display and accommodating a larger number of activities within the available space.
 
@@ -399,7 +398,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 10. **Layout columns - Tablet**:
-    The "Activity Layout columns - Tablet" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a tablet devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
+    The "Activity Layout columns - Tablet" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on tablet devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
 
     You typically have the following options:
 
@@ -407,7 +406,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     2. ***Two Columns***: Activities within the section are displayed in two columns, with multiple activities per row. This layout allows for a more compact presentation of activities within the section, utilizing the available space more efficiently.
 
-    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity display within the section, accommodating more activities within the available space.
+    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity displayed within the section, accommodating more activities within the available space.
 
     4. ***Four Columns***: Activities are displayed in four columns, with multiple activities per row. This layout allows for multiple activities to be shown in each row, increasing the density of the activity display and accommodating a larger number of activities within the available space.
 
@@ -418,7 +417,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 11. **Layout columns - Mobile**:
-    The "Activity Layout columns - Mobile" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a Mobile devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
+    The "Activity Layout columns - Mobile" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on Mobile devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
 
     You typically have the following options:
 
@@ -426,7 +425,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     2. ***Two Columns***: Activities within the section are displayed in two columns, with multiple activities per row. This layout allows for a more compact presentation of activities within the section, utilizing the available space more efficiently.
 
-    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity display within the section, accommodating more activities within the available space.
+    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity displayed within the section, accommodating more activities within the available space.
 
     4. ***Four Columns***: Activities are displayed in four columns, with multiple activities per row. This layout allows for multiple activities to be shown in each row, increasing the density of the activity display and accommodating a larger number of activities within the available space.
 
@@ -474,7 +473,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 3. **Background color**: The "Background color" option allows you to choose and apply a specific color as the background for an element or section in your design.
-    This color will be applied to either the section header or the entire section, depending on your selection in the above option "Apply background color". You can pick a color from a color palette or enter a specific color code to customize the background color to your preference.
+    This color will be applied to either the section header or the entire section, depending on your selection in the above option "Apply background-color". You can pick a color from a color palette or enter a specific color code to customize the background color to your preference.
     <br><br>
 
 4. **Use different background for completion**: 
@@ -489,7 +488,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 6. **Background Position**:
-    The "Background Position" option allows you to specify the position of the background image within the section. You can choose from various positions such as "top left", "top center", "top right", "center left", "center", "center right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
+    The "Background Position" option allows you to specify the position of the background image within the section. You can choose from various positions such as "top left", "top center", "top right", "center-left", "center", "center-right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Background Position" option in the course edit page.
@@ -527,7 +526,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     ***None***: No mask image will be applied. This means that the background image will be displayed as is, without any additional masking effect.
 
-    ***Uploaded mask image file***: When an image is uploaded in the "Section mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask image" option, the corresponding mask image will be applied to the section, creating a masked effect based on the selected image.
+    ***Uploaded mask image file***: When an image is uploaded in the "Section mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask Image" option, the corresponding mask image will be applied to the section, creating a masked effect based on the selected image.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Mask image" option in the course edit page.
@@ -562,14 +561,14 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 2. **Background color**:
-    The "Background color" option allows you to set a specific background color for the Categorize section block that contains the categorized sections. By selecting a background color, you can visually differentiate the categorize section block from other sections and enhance the overall appearance of your course.
+    The "Background color" option allows you to set a specific background color for the Categorize section block that contains the categorized sections. By selecting a background color, you can visually differentiate the categorized section block from other sections and enhance the overall appearance of your course.
     <br><br>
 
 3. **Text color**:
-    The "Text color" option allows you to set a specific text color for the block that contains the categorized sections. By selecting a text color, you can customize the appearance of the text within the categorize section block and ensure optimal readability and visual consistency with the rest of your course design.
+    The "Text color" option allows you to set a specific text color for the block that contains the categorized sections. By selecting a text color, you can customize the appearance of the text within the categorized section block and ensure optimal readability and visual consistency with the rest of your course design.
 
     <br><br>
-    <img src="./img/global/section-setting.png" alt="">
+    ![Global section setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/global/section-setting.png)
     <br><br>
     
 
@@ -589,7 +588,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 2. **Activity visits**:
-    The "Activity visits" option allows you to control the visibility of activity visit indicators within your course.
+    The "Activity Visits" option allows you to control the visibility of activity visit indicators within your course.
     Here are the available options:
 
     1. **Show**: This option displays the activity visit indicators for all activities in the course.
@@ -664,36 +663,36 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 #### Activity masking
 
 1. **Activity mask image**:
-    The "Activty masking image" refers to an image that is used to create a visual mask or overlay effect on a specific activty in a course. This image is applied to the activty's background to add an extra layer of design or visual interest. It can be a transparent or semi-transparent image that shapes or modifies the appearance of the activity's content, giving it a unique and customized look. Please note that you will need to upload the desired image file to be used as the mask image.
+    The "Activity masking image" refers to an image that is used to create a visual mask or overlay effect on a specific activity in a course. This image is applied to the activity's background to add an extra layer of design or visual interest. It can be a transparent or semi-transparent image that shapes or modifies the appearance of the activity's content, giving it a unique and customized look. Please note that you will need to upload the desired image file to be used as the mask image.
     <br><br>
 
 2. **Activity mask size**:
-    The "Mask image size" option allows you to adjust the size of the mask image applied to the activty. You can specify the desired size in terms of width and height to control how the mask image is scaled and displayed within the activty.
+    The "Mask image size" option allows you to adjust the size of the mask image applied to the activity. You can specify the desired size in terms of width and height to control how the mask image is scaled and displayed within the activity.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Mask size" option in the course edit page.
     <br><br>
 
 3. **Activity mask position**:
-    The "Mask position" option allows you to define the positioning of the mask image within the activty. By adjusting the mask position, you can control how the mask image is aligned or displayed within the activty block. This gives you flexibility in customizing the visual appearance of the activty and achieving the desired design effect.
+    The "Mask position" option allows you to define the positioning of the mask image within the activity. By adjusting the mask position, you can control how the mask image is aligned or displayed within the activity block. This gives you flexibility in customizing the visual appearance of the activity and achieving the desired design effect.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Mask position" option in the course edit page.
     <br><br>
 
 4. **Use different background for completion**:
-    When you select the option to "Use different background for completion" in the Format Designer, you can specify a background image that will be displayed specifically for completed activity. This allows you to visually distinguish completed items from the rest of the course content.
+    When you select the option to "Use different background for completion" in the Format Designer, you can specify a background image that will be displayed specifically for the completed activity. This allows you to visually distinguish completed items from the rest of the course content.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Use different background for completion" option in the course edit page.
     <br><br>
 
 5. **Background image (completed)**:
-    The "Background image (completed)" option allows you to set a specific background image for the activity that have been marked as completed. You can choose an image file to serve as the background for completed activity. This image will be displayed when an activty is marked as completed by the student.
+    The "Background image (completed)" option allows you to set a specific background image for the activity that has been marked as completed. You can choose an image file to serve as the background for the completed activity. This image will be displayed when an activity is marked as completed by the student.
     <br><br>
 
 6. **Background Position**:
-    The "Background Position" option allows you to specify the position of the background image within the activity. You can choose from various positions such as "top left", "top center", "top right", "center left", "center", "center right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
+    The "Background Position" option allows you to specify the position of the background image within the activity. You can choose from various positions such as "top left", "top center", "top right", "center-left", "center", "center-right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Background Position" option in the course edit page.
@@ -707,18 +706,18 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 8. **Background Repeat**:
-    The "Background Repeat" option allows you to specify how the background image should be repeated within the activty.
+    The "Background Repeat" option allows you to specify how the background image should be repeated within the activity.
 
-    1. ***Yes***: This option is selected for the "Background Repeat" and it does not fit the activty block, it will be displayed repeatedly. This repetition occurs both horizontally and vertically, ensuring that the entire activty block is covered with the image.
+    1. ***Yes***: This option is selected for the "Background Repeat" and if it does not fit the activity block, it will be displayed repeatedly. This repetition occurs both horizontally and vertically, ensuring that the entire activity block is covered with the image.
 
-    2. ***No***: The background image will not be repeated. It will be displayed only once within the activty block. If the image is larger than the activty block, it may be cropped or scaled to fit.
+    2. ***No***: The background image will not be repeated. It will be displayed only once within the activity block. If the image is larger than the activity block, it may be cropped or scaled to fit.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Background Repeat" option in the course edit page.
     <br><br>
 
 9. **Background gradient**:
-    The "Background Gradient" option allows you to apply a gradient effect to the background of the activty block. A gradient is a smooth transition between two or more colors, creating a visually pleasing and dynamic background.
+    The "Background Gradient" option allows you to apply a gradient effect to the background of the activity block. A gradient is a smooth transition between two or more colors, creating a visually pleasing and dynamic background.
 
     When enabling the "Background Gradient" option, you can specify the colors, direction, and type of gradient to be applied. You can choose from various gradient types, such as linear, radial, or diagonal, and define the starting and ending colors for the gradient.
 
@@ -731,14 +730,14 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 
     ***None***: No mask image will be applied. This means that the background image will be displayed as is, without any additional masking effect.
 
-    ***Uploaded mask image file***: When an image is uploaded in the "Activty mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask image" option, the corresponding mask image will be applied to the activty, creating a masked effect based on the selected image.
+    ***Uploaded mask image file***: When an image is uploaded in the "Activity mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask Image" option, the corresponding mask image will be applied to the activity, creating a masked effect based on the selected image.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Mask image" option in the course edit page.
     <br><br>
 
 11. **Minimum height**:
-    The "Minimum height" option for the course activty allows you to set a minimum height for each activty within the course.
+    The "Minimum height" option for the course activity allows you to set a minimum height for each activity within the course.
 
     ***- Advanced option***:
     The advanced option allows you to create a "Show more / less" toggle link that controls the visibility of the "Minimum height" option in the course edit page.
@@ -756,7 +755,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     The "Display Progress" option determines whether to show the progress of activities in the course. You can choose the appropriate option based on your preference and the desired visibility of activity progress in your course.
 
     <br><br>
-    <img src="./img/global/activity-setting.png" alt="">
+    ![Global activity setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/global/activity-setting.png)
     <br><br>
 
 
@@ -795,7 +794,7 @@ Overall, the Kanban Board course type in Moodle offers a dynamic and interactive
     When the "Kanban Board" course type is selected, the course layout options for displaying "all sections on one page" or "one section per page" will be disabled. In the Kanban Board layout, the sections are presented in a visual board-like format, and the concept of displaying sections on separate pages or all on one page is not applicable.
 
     <br><br>
-    <img src="./img/course/kanban-board-format-setting.png" alt="">
+    ![kanban-board-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/kanban-board-format-setting.png)
     <br><br>
 
 2. **List Width**:
@@ -814,7 +813,7 @@ It promotes a more structured and organized learning experience. The collapsible
 
 The collapsible sections make it easier for learners to locate and access specific course materials. Instead of scrolling through a long list of content, learners can expand the relevant section and quickly find the desired activity or resource.
     <br><br>
-    <img src="./img/collapsible-sections.png" alt="">
+    ![Collapsible section](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/collapsible-sections.png)
     <br><br>
 
 
@@ -833,13 +832,13 @@ The collapsible sections make it easier for learners to locate and access specif
     3. ***Collapsed***: All sections will be collapsed by default, hiding their content.
 
     <br><br>
-    <img src="./img/course/collapsible-section-format-setting.png" alt="">
+    ![collapsible-section-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/collapsible-section-format-setting.png)
     <br><br>
 
 
 ## Feature: Flow
 
-The "Flow" course type is aims to simplify the layout of course pages. It offers a unique presentation style where sections and activities are displayed as squares, providing a visually appealing and intuitive learning experience. The "Flow" course type enhances the usability of Moodle courses by introducing collapsible sections that resemble activities, making it easy for learners to navigate and access course content.
+The "Flow" course type is aimed to simplify the layout of course pages. It offers a unique presentation style where sections and activities are displayed as squares, providing a visually appealing and intuitive learning experience. The "Flow" course type enhances the usability of Moodle courses by introducing collapsible sections that resemble activities, making it easy for learners to navigate and access course content.
 
 In flow type, sections and activities are presented as squares, creating a cohesive and visually distinct layout. Sections can be expanded or collapsed, similar to collapsible sections. However, a section must contain at least one activity to be expandable.
 Collapsed sections with activities are displayed as a stack, ensuring an organized and compact view of course content when expanding a new section, the screen automatically scrolls to make the opened section visible to the learner.
@@ -869,10 +868,10 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 3. **Flow animation**:
     The expansion and collapsing of sections are animated, providing a smooth and visually appealing transition between states.
     
-    An option to disable animation is available as a configurable setting. A global setting allows the configuration of the animation speed, use the **Flow Animation** config in course settings to setup different animation time  for each course.
+    An option to disable animation is available as a configurable setting. A global setting allows the configuration of the animation speed, use the **Flow Animation** config in course settings to set up different animation times for each course.
 
     <br><br>
-    <img src="./img/course/flow-format-setting.png" alt="">
+    ![Flow-format-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/flow-format-setting.png)
     <br><br>
 
 > Note: Except for "minimum height", "layout columns" and "Circle size" the layout settings of sections are disabled when using the "Flow" course type.
@@ -899,13 +898,13 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 5. **Choose the staff role**:
-    Please select the staff role from the available options. The staff role is typically assigned to "Teacher, Manager, Non-editing teacher or Student" who have additional privileges and responsibilities within the system.
+    Please select the staff role from the available options. The staff role is typically assigned to a "Teacher, Manager, Non-editing teacher or Student" who have additional privileges and responsibilities within the system.
 
     <br><br>
-    <img src="./img/course/course-header.png" alt="">
+    ![Course header](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/course-header.png)
     <br><br>
 
-#### Hero activitiy:
+#### Hero activity:
 
 1. **Section-0 activities**:
 
@@ -937,7 +936,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     ***Enabled***: This option allows you to include both the default "activity type" and the activity link on the navtab in the "Secondary navigation" tab when using the "Hero activity" feature.
 
     <br><br>
-    <img src="./img/course/course-hero-activity.png" alt="">
+    ![Course-hero-activity](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/course-hero-activity.png)
     <br><br>
 
 
@@ -977,7 +976,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 7. **Back to main course**:
     The "Back to main course" button is a feature that provides a convenient way for students to navigate back to the main course from a prerequisite course.
     <br><br>
-    <img src="./img/course/course-prerequisite.png" alt="">
+    ![Course-prerequisite](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/course-prerequisite.png)
     <br><br>
 
 
@@ -1000,7 +999,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br>
 
     <br><br>
-    <img src="./img/section/layout-setting.png" alt="">
+    ![Layout-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section/layout-setting.png)
     <br><br>
 
 
@@ -1097,18 +1096,18 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     You can choose the appropriate image circle size based on your design preferences and the desired visual presentation of the activity images within the circle layout.
 
     <br><br>
-    <img src="./img/section/layout-pro-setting.png" alt="">
+    ![Layout-pro-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section/layout-pro-setting.png)
     <br><br>
 
 
 *Flow course type - Section layout setting*:
     When the Flow format is selected, some of the layout settings for sections are disabled, including options like "Section container width," "Section content width," "Background color," and others. However, the settings for "Minimum height," "Layout columns," and "Circle size" remain enabled, allowing you to customize these specific aspects of the section layout in the Flow format.
     <br><br>
-    <img src="./img/section/layout-setting-flow-format.png" alt="">
+![Flow-format-layout-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section/layout-setting-flow-format.png)
     <br><br>
 
 
-> When using the "Flow" course type, most of the layout settings for sections are disabled. The only available settings are "Minimum height," "Layout columns," and "Circle size." These settings allow you to customize the minimum height of sections, the number of columns in the layout, and the size of the circles used in the flow animation. Other section layout options, such as section container width, section content width, and Section width in different screen size are not applicable in the flow layout and are therefore disabled.
+> When using the "Flow" course type, most of the layout settings for sections are disabled. The only available settings are "Minimum height," "Layout columns," and "Circle size." These settings allow you to customize the minimum height of sections, the number of columns in the layout, and the size of the circles used in the flow animation. Other section layout options, such as section container width, section content width, and Section width in different screen sizes are not applicable in the flow layout and are therefore disabled.
 
 
 ### Design - Designer Pro Activity setting
@@ -1179,25 +1178,25 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     The "Text color" option is applied specifically to the section title and section summary. It allows you to customize the color of the text within these elements, ensuring that they stand out and are easily readable. Other text within the section, such as activity descriptions or content, may not be affected by this setting.
 
     <br><br>
-    <img src="./img/section/design-setting.png" alt="">
+    ![Design-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section/design-setting.png)
     <br><br>
 
 
 #### Section type [Categorize section block] - Designer Pro Activity setting
 
 1. **Title**:
-    The "Title" refers to group and categorize a specific section within a course. It provides a way to organize and classify sections based on specific criteria or themes, making it easier for learners to navigate and locate the content they need. This feature helps create a more structured and organized course layout.
+    The "Title" refers to a group and categorizes a specific section within a course. It provides a way to organize and classify sections based on specific criteria or themes, making it easier for learners to navigate and locate the content they need. This feature helps create a more structured and organized course layout.
     <br><br>
 
 2. **Background color**:
-    The "Background color" option allows you to set a specific background color for the Categorize section block that contains the categorized sections. By selecting a background color, you can visually differentiate the categorize section block from other sections and enhance the overall appearance of your course.
+    The "Background color" option allows you to set a specific background color for the Categorize section block that contains the categorized sections. By selecting a background color, you can visually differentiate the categorized section block from other sections and enhance the overall appearance of your course.
     <br><br>
 
 3. **Text color**:
-    The "Text color" option allows you to set a specific text color for the block that contains the categorized sections. By selecting a text color, you can customize the appearance of the text within the categorize section block and ensure optimal readability and visual consistency with the rest of your course design.
+    The "Text color" option allows you to set a specific text color for the block that contains the categorized sections. By selecting a text color, you can customize the appearance of the text within the categorized section block and ensure optimal readability and visual consistency with the rest of your course design.
 
     <br><br>
-    <img src="./img/section/section-type.png" alt="">
+    ![Section-type](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section/section-type.png)
     <br><br>
 
 
@@ -1292,8 +1291,8 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     
     You can choose the desired option based on your preferences and the desired display of completion badges for activities in your course.
 
-     <br><br>
-    <img src="./img/activity/design-setting.png" alt="">
+    <br><br>
+    ![Design-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/activity/design-setting.png)
     <br><br>
 
 
@@ -1373,7 +1372,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     2. ***Use custom name on course / section pages***: Enabling this option will show the custom name in the "secondary menu" on the course and section pages.
 
     <br><br>
-    <img src="./img/activity/design-pro-setting.png" alt="">
+    ![Design-pro-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/activity/design-pro-setting.png)
     <br><br>
 
 
@@ -1390,10 +1389,10 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
 2. **Order**:
 
-    This option allows you to determine the position of the Section-0 activity link on the "Secondary navigation" tab.
+    This option allows you to determine the position of the Section-0 activity link on the "Secondary Navigation" tab.
 
     <br><br>
-    <img src="./img/activity/hero-activity.png" alt="">
+    ![Hero-activity](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/activity/hero-activity.png)
     <br><br>
 
 # Activity Layout
@@ -1402,21 +1401,21 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     The Text Links activity layout is a minimalist approach to displaying activities within a course. It presents activities as simple text-based links, typically showcasing the activity title or a brief description. This layout is often used when a clean and straightforward presentation is desired, allowing learners to easily navigate and access the activity content. The text links may be organized in a list format, a grid, or other arrangements based on the course design. This layout prioritizes simplicity and ease of use, providing learners with a clear and concise overview of the available activities.
 
     <br><br>
-    <img src="./img/section-layout-links.png" alt="">
+    ![Section-layout-links](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section-layout-links.png)
     <br><br>
 
 2. **List**
     The List activity layout is a traditional and commonly used format for displaying activities within a course. In this layout, activities are presented in a vertical list, typically showing the activity title along with additional information such as the activity type, due date, or completion status. Each activity is listed one below the other, making it easy for learners to scroll through and navigate the activities in a sequential manner. The List layout provides a clear and organized view of the activities, allowing learners to easily locate and access specific activities within the course.
 
     <br><br>
-    <img src="./img/section-layout-list.png" alt="">
+    ![Section-layout-list](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section-layout-list.png)
     <br><br>    
 
 3. **Cards**
     The Cards activity layout is a visually appealing and modern format for displaying activities within a course. In this layout, activities are presented as individual cards, each representing a specific activity. Each card typically includes the activity title, a brief description, and additional information such as the activity type, due date, or completion status. The Cards layout allows for a more interactive and engaging display, with the ability to showcase activity images or icons. Learners can easily navigate through the activities by scrolling horizontally or vertically, depending on the design. The Cards layout provides a visually rich and intuitive way for learners to interact with and access the activities in the course.
 
     <br><br>
-    <img src="./img/section-layout-cards.png" alt="">
+    ![Section-layout-cards](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/section-layout-cards.png)
     <br><br>
 
 4. **Vertical Circles - Design Pro Plugin**
@@ -1425,14 +1424,14 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     The circles are arranged in a column, allowing learners to scroll through the activities vertically. This layout provides a compact and visually engaging representation of the activities, making it easy for learners to navigate through the course content.
 
     <br><br>
-    <img src="./img/circle-layout.png" alt="">
+    ![Circle-layout](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/circle-layout.png)
     <br><br>
 
 5. **Horizontal Circles - Design Pro Plugin**
     In the Horizontal Circles activity layout, the circles are arranged horizontally to display the activity images. Each activity is represented by a circular container that includes the activity image. The circles are placed side by side, allowing learners to scroll horizontally to view the activities. The other activity details such as the title, description, and additional information are typically displayed adjacent to the circles. This layout provides a visually appealing and interactive way to navigate through the activities in a horizontal manner.
 
     <br><br>
-    <img src="./img/circle-layout.png" alt="">
+    ![Circle-layout](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/circle-layout.png)
     <br><br>
 
 
