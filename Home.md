@@ -484,7 +484,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
     <br><br>
 
 5. **Background image (completed)**:
-    The "Background image (completed)" option allows you to set a specific background image for the section that have been marked as completed. You can choose an image file to serve as the background for completed sections. This image will be displayed when an section is marked as completed by the student.
+    The "Background image (completed)" option allows you to set a specific background image for the section that have been marked as completed. You can choose an image file to serve as the background for completed sections. This image will be displayed when a section is marked as completed by the student.
     <br><br>
 
 6. **Background Position**:
@@ -553,7 +553,7 @@ To access the Designer global configuration Go to "*`Site administration > Plugi
 #### Section type (Categorize section block)
 
 1. **Title**:
-    The "Title" refers to group and categorize a specific section within a course. It provides a way to organize and classify sections based on specific criteria or themes, making it easier for learners to navigate and locate the content they need. This feature helps create a more structured and organized course layout.
+    The "Title" refers to a group and categorize a specific section within a course. It provides a way to organize and classify sections based on specific criteria or themes, making it easier for learners to navigate and locate the content they need. This feature helps create a more structured and organized course layout.
     <br>
 
     ***- Advanced option***:
@@ -820,7 +820,7 @@ The collapsible sections make it easier for learners to locate and access specif
 1. **Accordion**:
     Accordion is a user interface pattern commonly used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area.
 
-    1. ***Enable***: "Accordion" used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area. By default, only one section is expanded at a time, and clicking on a section's title will collapse or expand its content.
+    1. ***Enable***: "Accordion" is used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area. By default, only one section is expanded at a time, and clicking on a section's title will collapse or expand its content.
 
     2. ***Disable***: When the accordion is disabled, it means that all the sections will be expanded by default, displaying their content simultaneously without the ability to collapse or expand them individually. This layout is useful when you want to present all the section content to the users without the need for collapsing or expanding functionality.
 
@@ -852,7 +852,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 1. **Accordion**:
     Accordion is a user interface pattern commonly used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area.
 
-    1. ***Enable***: "Accordion" used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area. By default, only one section is expanded at a time, and clicking on a section's title will collapse or expand its content.
+    1. ***Enable***: "Accordion" is used to display content in a collapsible and expandable manner. It consists of a series of panels or sections, each containing a title and content area. By default, only one section is expanded at a time, and clicking on a section's title will collapse or expand its content.
 
     2. ***Disable***: When the accordion is disabled, it means that all the sections will be expanded by default, displaying their content simultaneously without the ability to collapse or expand them individually. This layout is useful when you want to present all the section content to the users without the need for collapsing or expanding functionality.
 
@@ -876,7 +876,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
 > Note: Except for "minimum height", "layout columns" and "Circle size" the layout settings of sections are disabled when using the "Flow" course type.
 
-> When using the "Flow" course type, most of the layout settings for sections are disabled. The only available settings are "Minimum height," "Layout columns," and "Circle size." These settings allow you to customize the minimum height of sections, the number of columns in the layout, and the size of the circles used in the flow animation. Other section layout options, such as section container width, section content width, and Section width in different screen size are not applicable in the flow layout and are therefore disabled.
+> When using the "Flow" course type, most of the layout settings for sections are disabled. The only available settings are "Minimum height," "Layout columns," and "Circle size." These settings allow you to customize the minimum height of sections, the number of columns in the layout, and the size of the circles used in the flow animation. Other section layout options, such as section container width, section content width, and Section width in different screen sizes are not applicable in the flow layout and are therefore disabled.
 
 
 #### Course header:
@@ -912,7 +912,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     1. ***Disabled***: This option disables the section, making it inaccessible to students.
     2. ***Make hero activity and hide section 0***: This option designates the section title link as a hero activity on the "Secondary navigation" tab and hides the Section-0 label from the view, making it easily accessible for students.
-    3. ***Make hero activity and keep section 0 visible***: This option designates the section title link as a hero activity  while still keeping the Section-0 label visible on the "Secondary navigation" tab on the course view page for students.
+    3. ***Make hero activity and keep section 0 visible***: This option designates the section title link as a hero activity while still keeping the Section-0 label visible on the "Secondary navigation" tab on the course view page for students.
     <br><br>
 
 2. **Show as tab** (Hero activity):
@@ -926,14 +926,14 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
 3. **Order**:
 
-    This option allows you to determine the position of the "Section-0" activity link on the "Secondary navigation" tab.
+    This option allows you to determine the position of the "Section-0" activity link on the "Secondary Navigation" tab.
     <br><br>
 
 4. **Avoid duplicate entry**:
 
-    ***Disabled***: This option allows you to exclude the "activity link" from appearing on the navtab in the "Secondary navigation" tab when using the "Hero activity" feature. Only the default "activity type" will be displayed on the navtab.
+    ***Disabled***: This option allows you to exclude the "activity link" from appearing on the nav tab in the "Secondary navigation" tab when using the "Hero activity" feature. Only the default "activity type" will be displayed on the nav tab.
 
-    ***Enabled***: This option allows you to include both the default "activity type" and the activity link on the navtab in the "Secondary navigation" tab when using the "Hero activity" feature.
+    ***Enabled***: This option allows you to include both the default "activity type" and the activity link on the nav tab in the "Secondary navigation" tab when using the "Hero activity" feature.
 
     <br><br>
     ![Course-hero-activity](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/course/course-hero-activity.png)
@@ -946,8 +946,8 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     The "Prerequisites display" option provides three choices for displaying prerequisite courses:
 
     1. ***Disabled***: This option disables the display of prerequisite courses. Prerequisites will not be shown to users.
-    2. ***Above course content***: With this option selected, prerequisite courses will be displayed as card above the main course content. Users will see the prerequisite courses listed before they can access the current course.
-    3. ***On separate tab***: This option displays the prerequisite courses link in the "Secondary navigation" tab. Users can navigate to the prerequisite tab to view the required courses before accessing the current course.
+    2. ***Above course content***: With this option selected, prerequisite courses will be displayed as cards above the main course content. Users will see the prerequisite courses listed before they can access the current course.
+    3. ***On separate tab***: This option displays the prerequisite courses link in the "Secondary Navigation" tab. Users can navigate to the prerequisite tab to view the required courses before accessing the current course.
     <br><br>
 
 2. **Prerequisites title**:
@@ -1037,7 +1037,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br>
 
 9. **Layout columns - Desktop**:
-    The "Activity Layout columns - Desktop in section" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a desktop or larger screen. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
+    The "Activity Layout columns - Desktop in the section" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a desktop or larger screen. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
 
     You typically have the following options:
 
@@ -1045,7 +1045,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     2. ***Two Columns***: Activities within the section are displayed in two columns, with multiple activities per row. This layout allows for a more compact presentation of activities within the section, utilizing the available space more efficiently.
 
-    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity display within the section, accommodating more activities within the available space.
+    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity displayed within the section, accommodating more activities within the available space.
 
     4. ***Four Columns***: Activities are displayed in four columns, with multiple activities per row. This layout allows for multiple activities to be shown in each row, increasing the density of the activity display and accommodating a larger number of activities within the available space.
 
@@ -1053,7 +1053,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 10. **Layout columns - Tablet**:
-    The "Activity Layout columns - Tablet" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a tablet devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
+    The "Activity Layout columns - Tablet" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on tablet devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
 
     You typically have the following options:
 
@@ -1061,7 +1061,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     2. ***Two Columns***: Activities within the section are displayed in two columns, with multiple activities per row. This layout allows for a more compact presentation of activities within the section, utilizing the available space more efficiently.
 
-    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity display within the section, accommodating more activities within the available space.
+    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity displayed within the section, accommodating more activities within the available space.
 
     4. ***Four Columns***: Activities are displayed in four columns, with multiple activities per row. This layout allows for multiple activities to be shown in each row, increasing the density of the activity display and accommodating a larger number of activities within the available space.
 
@@ -1069,7 +1069,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 11. **Layout columns - Mobile**:
-    The "Activity Layout columns - Mobile" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on a Mobile devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
+    The "Activity Layout columns - Mobile" option refers to the number of columns in which activities are displayed within a section on the course page when viewed on Mobile devices. This setting allows you to customize the layouts of activities, except for the "List layout," within each section to best suit your needs.
 
     You typically have the following options:
 
@@ -1077,7 +1077,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     2. ***Two Columns***: Activities within the section are displayed in two columns, with multiple activities per row. This layout allows for a more compact presentation of activities within the section, utilizing the available space more efficiently.
 
-    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity display within the section, accommodating more activities within the available space.
+    3. ***Three Columns***: Activities within the section are displayed in three columns, with multiple activities per row. This layout further increases the density of activity displayed within the section, accommodating more activities within the available space.
 
     4. ***Four Columns***: Activities are displayed in four columns, with multiple activities per row. This layout allows for multiple activities to be shown in each row, increasing the density of the activity display and accommodating a larger number of activities within the available space.
 
@@ -1125,7 +1125,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 3. **Background color**: The "Background color" option allows you to choose and apply a specific color as the background for an element or section in your design.
-    This color will be applied to either the section header or the entire section, depending on your selection in the above option "Apply background color". You can pick a color from a color palette or enter a specific color code to customize the background color to your preference.
+    This color will be applied to either the section header or the entire section, depending on your selection in the above option "Apply background-color". You can pick a color from a color palette or enter a specific color code to customize the background color to your preference.
     <br><br>
 
 4. **Use different background for completion**:
@@ -1133,11 +1133,11 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 5. **Background image (completed)**:
-    The "Background image (completed)" option allows you to set a specific background image for the section that have been marked as completed. You can choose an image file to serve as the background for completed sections. This image will be displayed when an section is marked as completed by the student.
+    The "Background image (completed)" option allows you to set a specific background image for the section that have been marked as completed. You can choose an image file to serve as the background for completed sections. This image will be displayed when a section is marked as completed by the student.
     <br><br>
 
 6. **Background Position**:
-    The "Background Position" option allows you to specify the position of the background image within the section. You can choose from various positions such as "top left", "top center", "top right", "center left", "center", "center right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
+    The "Background Position" option allows you to specify the position of the background image within the section. You can choose from various positions such as "top left", "top center", "top right", "center-left", "center", "center-right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
     <br><br>
 
 7. **Background Size**:
@@ -1163,7 +1163,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     ***None***: No mask image will be applied. This means that the background image will be displayed as is, without any additional masking effect.
 
-    ***Uploaded mask image file***: When an image is uploaded in the "Section mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask image" option, the corresponding mask image will be applied to the section, creating a masked effect based on the selected image.
+    ***Uploaded mask image file***: When an image is uploaded in the "Section mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask Image" option, the corresponding mask image will be applied to the section, creating a masked effect based on the selected image.
     <br><br>
 
 11. **Mask size**:
@@ -1310,7 +1310,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 4. **Background Position**:
-    The "Background Position" option allows you to specify the position of the background image within the activity. You can choose from various positions such as "top left", "top center", "top right", "center left", "center", "center right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
+    The "Background Position" option allows you to specify the position of the background image within the activity. You can choose from various positions such as "top left", "top center", "top right", "center-left", "center", "center-right", "bottom left", "bottom center", and "bottom right". This allows you to precisely control the placement of the background image to achieve the desired visual effect.
     <br><br>
 
 5. **Background Size**:
@@ -1318,15 +1318,15 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     <br><br>
 
 6. **Background Repeat**:
-    The "Background Repeat" option allows you to specify how the background image should be repeated within the activty.
+    The "Background Repeat" option allows you to specify how the background image should be repeated within the activity.
 
-    1. ***Yes***: This option is selected for the "Background Repeat" and it does not fit the activty block, it will be displayed repeatedly. This repetition occurs both horizontally and vertically, ensuring that the entire activty block is covered with the image.
+    1. ***Yes***: This option is selected for the "Background Repeat" and if it does not fit the activity block, it will be displayed repeatedly. This repetition occurs both horizontally and vertically, ensuring that the entire activity block is covered with the image.
 
-    2. ***No***: The background image will not be repeated. It will be displayed only once within the activty block. If the image is larger than the activty block, it may be cropped or scaled to fit.
+    2. ***No***: The background image will not be repeated. It will be displayed only once within the activity block. If the image is larger than the activity block, it may be cropped or scaled to fit.
     <br><br>
 
 7. **Background gradient**:
-    The "Background Gradient" option allows you to apply a gradient effect to the background of the activty block. A gradient is a smooth transition between two or more colors, creating a visually pleasing and dynamic background.
+    The "Background Gradient" option allows you to apply a gradient effect to the background of the activity block. A gradient is a smooth transition between two or more colors, creating a visually pleasing and dynamic background.
 
     When enabling the "Background Gradient" option, you can specify the colors, direction, and type of gradient to be applied. You can choose from various gradient types, such as linear, radial, or diagonal, and define the starting and ending colors for the gradient.
 
@@ -1338,15 +1338,15 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     1. ***None***: No mask image will be applied. This means that the background image will be displayed as is, without any additional masking effect.
 
-    2. ***Uploaded mask image file***: When an image is uploaded in the "Activty mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask image" option, the corresponding mask image will be applied to the activty, creating a masked effect based on the selected image.
+    2. ***Uploaded mask image file***: When an image is uploaded in the "Activity mask image" option, the uploaded file will be visible as an option in the "Mask image" select box. By selecting the uploaded image from the "Mask Image" option, the corresponding mask image will be applied to the activity, creating a masked effect based on the selected image.
     <br><br>
 
 2. **Activity mask size**:
-    The "Mask image size" option allows you to adjust the size of the mask image applied to the activty. You can specify the desired size in terms of width and height to control how the mask image is scaled and displayed within the activty.
+    The "Mask image size" option allows you to adjust the size of the mask image applied to the activity. You can specify the desired size in terms of width and height to control how the mask image is scaled and displayed within the activity.
     <br><br>
 
 3. **Activity mask position**:
-    The "Mask position" option allows you to define the positioning of the mask image within the activty. By adjusting the mask position, you can control how the mask image is aligned or displayed within the activty block. This gives you flexibility in customizing the visual appearance of the activty and achieving the desired design effect.
+    The "Mask position" option allows you to define the positioning of the mask image within the activity. By adjusting the mask position, you can control how the mask image is aligned or displayed within the activity block. This gives you flexibility in customizing the visual appearance of the activity and achieving the desired design effect.
 
 
 ### Module General Styles - Designer Pro Activity setting
@@ -1368,15 +1368,15 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     When you select the "custom" option in the "Secondary menu title" setting, the "Custom title" option becomes visible.
     The "Custom title" option provides two enable options:
 
-    1. ***Use custom name in course index***: Enabling this option will display the custom name in the "secondary menu" on the course index, providing a personalized title for the link.
-    2. ***Use custom name on course / section pages***: Enabling this option will show the custom name in the "secondary menu" on the course and section pages.
+    1. ***Use the custom name in the course index***: Enabling this option will display the custom name in the "secondary menu" on the course index, providing a personalized title for the link.
+    2. ***Use the custom name on course/section pages***: Enabling this option will show the custom name in the "secondary menu" on the course and section pages.
 
     <br><br>
     ![Design-pro-setting](https://github.com/prasanna-lmsace/moodle-format_designer/blob/master/img/activity/design-pro-setting.png)
     <br><br>
 
 
-### Hero activitiy
+### Hero activity
 
 1. **Show as tab** (Hero activity):
 
@@ -1384,7 +1384,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     1. ***Disabled***: This option disables the hero activity for the section-0, meaning the section title link will not be displayed as a tab in the secondary navigation.
     2. ***Everywhere***: This option enables the hero activity to be displayed as a tab in the "secondary navigation" for all pages within the course and activity or other pages.
-    3. ***Only on course main page***: This option limits the display of the hero activity tab to the main page of the course. It will not be shown in the "secondary navigation" on the activity or other pages.
+    3. ***Only on the course main page***: This option limits the display of the hero activity tab to the main page of the course. It will not be shown in the "secondary navigation" on the activity or other pages.
     <br><br>
 
 2. **Order**:
@@ -1537,14 +1537,14 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
     **Version: 1.0**:
         
     1. **Section Layout Switcher**:
-        The Section Layout Switcher is a feature that allows users to change the layout or presentation style of sections within a course. It provides options to switch between different section layouts, such as a ***Link layout***, ***List layout***, ***Card layout*** and ***Circles layout***  supported by the course plugin.
+        The Section Layout Switcher is a feature that allows users to change the layout or presentation style of sections within a course. It provides options to switch between different section layouts, such as a ***Link layout***, ***List layout***, ***Card layout***, and ***Circles layout***  supported by the course plugin.
             
     2. **Elements**:
         1. ***Module type***:
         Module type refers to the different types or formats of activities or resources available within a course
 
         2. ***Description***:
-        Module description refers to the descriptive information that provides an details about a specific module or activity within a course.
+        Module description refers to the descriptive information that provides details about a specific module or activity within a course.
         
         3. ***Visit count***:
         Visit count refers to the number of times a specific resource within a course has been accessed or viewed by users.
@@ -1553,7 +1553,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
         Activity completion refers to the tracking and recording of learners' progress and completion status for specific activities within a course/
         
         5. ***Call to action***:
-        The purpose of an Call to action is to guide learners in engaging with the learning content.
+        The purpose of a Call to action is to guide learners in engaging with the learning content.
 
     <br>
 
@@ -1568,7 +1568,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     4. Section layout ***(New)***
 
-    5. Text link, List layout and Card layout improvements.
+    5. Text link, List layout, and Card layout improvements.
 
     6. Circles Layout ***(New)***
 
@@ -1578,7 +1578,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     <br>
     
-    **Versiopn 1.2**:
+    **Version 1.2**:
 
     1. Background image for completed section/activity ***(New)***
 
@@ -1590,7 +1590,7 @@ The section layout switcher is removed when using the "Flow" course type, ensuri
 
     5. Section width ***(New)***
 
-    6. Whole activity clickable when using list or card layout
+    6. Whole activity is clickable when using a list or card layout
 
     7. Activity and section image overlays/masks ***(New)***
 
